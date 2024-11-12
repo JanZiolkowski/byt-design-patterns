@@ -1,0 +1,5 @@
+C:\Users\janaz\OneDrive\Pulpit\PJATK\PJATK_Winter_Semester_2024.2025\BYT\repositories\byt-design-patterns\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\janaz\OneDrive\Pulpit\PJATK\PJATK_Winter_Semester_2024.2025\BYT\repositories\byt-design-patterns\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.AssemblyInfoInputs.cache
+C:\Users\janaz\OneDrive\Pulpit\PJATK\PJATK_Winter_Semester_2024.2025\BYT\repositories\byt-design-patterns\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.AssemblyInfo.cs
+C:\Users\janaz\OneDrive\Pulpit\PJATK\PJATK_Winter_Semester_2024.2025\BYT\repositories\byt-design-patterns\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.csproj.CoreCompileInputs.cache
+C:\Users\janaz\OneDrive\Pulpit\PJATK\PJATK_Winter_Semester_2024.2025\BYT\repositories\byt-design-patterns\DesignPattern\DesignPattern\obj\Debug\net8.0\DesignPattern.sourcelink.json
