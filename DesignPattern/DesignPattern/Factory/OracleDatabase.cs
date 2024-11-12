@@ -1,6 +1,9 @@
 ﻿
 namespace DesignPattern.Factory
 {
+    /**
+     * Concrete implementation of IDatabase interface
+     */
     public class OracleDatabase : IDatabase
     {
         public void Connect()
