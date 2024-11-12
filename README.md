@@ -5,7 +5,7 @@ The specific course, for which the contents and functionality of the app are bei
 
 ## Description of the Task:
 
-** Load skeleton project “DesignPattern” to your IDE of choice and implement provided design patterns with following business context (already prepared). **
+**Load skeleton project “DesignPattern” to your IDE of choice and implement provided design patterns with following business context (already prepared).**
 You need to only add code where there is explicit instruction for you to do so. Other classes are already prepared to properly function in a properly designed system.
 
 1.	Factory Design Pattern (2 points)
