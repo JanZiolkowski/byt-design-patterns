@@ -35,3 +35,6 @@ You need to analyze the information flow in the code and implement only necessar
 
 ## Useful links:
 - [Refractoring Guru](https://refactoring.guru/design-patterns?classId=35a858ac-c7cd-4cf0-a1d1-eadc77572beb&assignmentId=04610f66-4f9c-4147-9579-e4d7c53b96a7&submissionId=5748d9c6-64f3-ed4f-42d9-db8445286a59)
+- [Factory Design Pattern](https://refactoring.guru/design-patterns/factory-method)
+- [Adapter Design Pattern](https://refactoring.guru/design-patterns/adapter)
+- [Observer Design Pattern](https://refactoring.guru/design-patterns/observer)
