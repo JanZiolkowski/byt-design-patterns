@@ -10,5 +10,28 @@ namespace DesignPattern.Observer
         //3. Registering the Observer with the Subject
         //4. Removing the Observer from the Subject
         //5. Observer will get a notification from the Subject using the following Method
+        public string UserName
+        {
+            get => userName;
+            set => userName = value ?? throw new ArgumentNullException(nameof(value),"The username cannot be set to null!");
+        }
+
+        public string Avability;
+        
+        public void Update(string availability)
+        {
+            Avability = availability;
+            Console.WriteLine(userName + "has been notified about state of the subject object. Current state: "+availability);
+        }
+
+        public void AddSubscriber(Subject subject)
+        {
+            subject.RegisterObserver(this);
+        }
+
+        public void RemoveSubscriber(Subject subject)
+        {
+            subject.RemoveObserver(this);
+        }
     }
 }
