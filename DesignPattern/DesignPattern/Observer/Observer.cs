@@ -16,6 +16,7 @@ namespace DesignPattern.Observer
             set => userName = value ?? throw new ArgumentNullException(nameof(value),"The username cannot be set to null!");
         }
 
+        public ISubject? Subject;
         public string Avability;
         
         public void Update(string availability)
@@ -24,14 +25,16 @@ namespace DesignPattern.Observer
             Console.WriteLine(userName + "has been notified about state of the subject object. Current state: "+availability);
         }
 
-        public void AddSubscriber(Subject subject)
+        public void AddSubscriber(ISubject subject)
         {
+            Subject = subject;
             subject.RegisterObserver(this);
         }
 
-        public void RemoveSubscriber(Subject subject)
+        public void RemoveSubscriber(ISubject subject)
         {
             subject.RemoveObserver(this);
+            Subject = null;
         }
     }
 }
